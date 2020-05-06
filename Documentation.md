@@ -2,6 +2,12 @@
 
 ### Transformation for hits + parameters:
 
+These transformations have two purposes:
+
+1. perform non-linear transforms to facilitate the work of the NN (NNs have issues with circular/spherical quantities)
+42. provide quantities reflecting approximate symmetries
+42. apply time symmetry
+
 Inputs:
 * hits: (x, y, z) DOM position, hit time, hit charge (unused)
 * params: (x, y, z, t) vertex, (zen, az) neutrino direction, E_trck, E_cscd
