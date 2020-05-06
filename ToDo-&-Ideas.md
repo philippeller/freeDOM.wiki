@@ -12,7 +12,9 @@
 
 ## Reco part
 
+* Goal: being able to reco ~10k events in one go, rather than a single event very fast, this would allow to evaluate the reco quality based on distributions
 * Minimizer strategy to allow for massive parallelization
   * zmq client/server structure for likelihood computations?
 * Use available gradients?
 * for beginning, could use same minimizer as retro (spherical CRS), as it is a known part of the equation
+* What about actually sampling the posterior, now that we'd have a fast enough likelihhod?
