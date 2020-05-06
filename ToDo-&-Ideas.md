@@ -15,3 +15,4 @@
 * Minimizer strategy to allow for massive parallelization
   * zmq client/server structure for likelihood computations?
 * Use available gradients?
+* for beginning, could use same minimizer as retro (spherical CRS), as it is a known part of the equation
