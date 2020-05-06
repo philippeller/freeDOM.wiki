@@ -7,3 +7,6 @@ Let's use this place to collect ideas, references, presentations etc
 2. add files under `files/...` or images under `images/...`
 3. commit and push
 4. include those in a wiki page with `[[/images/path/to/image.png|ALT TEXT]]` or `[link text](files/path/to/file "ALT TEXT")`
+
+
+Edit from Martin
