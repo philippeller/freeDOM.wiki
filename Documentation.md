@@ -2,7 +2,7 @@
 
 ### Transformation for hits + parameters:
 
-These transformations serve two purposes:
+These transformations serve the following purposes:
 
 1. perform non-linear transforms to facilitate the work of the NN (NNs have issues with circular/spherical quantities)
 42. provide quantities reflecting approximate symmetries
