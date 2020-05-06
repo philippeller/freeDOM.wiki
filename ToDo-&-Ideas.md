@@ -9,6 +9,13 @@
 * Try with Upgrade MC
 * Determine valid parameter ranges
 * Include info whether a pulse is HLC or SCL
+  Reco pulses contain a `flag`, that we could input to the NN.
+  The value of the flag in `I3RecoPulse` is the sum of:
+    ```
+    1: icecube.dataclasses.PulseFlags.LC
+    2: icecube.dataclasses.PulseFlags.ATWD
+    4: icecube.dataclasses.PulseFlags.FADC
+    ```
 
 ## Reco part
 
