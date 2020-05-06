@@ -5,6 +5,7 @@
 * Semi-supervised training on data?
 * Try with Upgrade MC
 * Determine valid parameter ranges
+* Include info whether a pulse is HLC or SCL
 
 ## Reco part
 
