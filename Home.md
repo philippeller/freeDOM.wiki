@@ -1,6 +1,8 @@
-Welcome to the freeDOM wiki!
+**Welcome to the freeDOM wiki!**
 
 Let's use this place to collect ideas, references, presentations etc
+
+***
 
 To add files (talks, images, ...):
 1. clone the wiki repo `git@github.com:philippeller/freeDOM.wiki.git` (it is separate from the repo that contains the code)
