@@ -15,7 +15,7 @@ These transformations serve the following purposes:
 **Outputs:**
 * `delta`: difference to speed-of-light travel between hit and event vertex
 * `dist`: distance event vertex - hit DOM position (= length of `d`)
-* `costheta`: zenith angle between event vertex and hit DOM position
+* `costheta`: zenith angle of the line connecting event vertex and hit DOM position
 * `absdeltaphidir` : absolute angular offset in the (x,y)-plane of neutrino direction to the line connecting event vertex and hit DOM position
 * `dir` : 3-component, normalized vector: the neutrino direction
 * `d` : 3-component vector, distance between event vertex and hit DOM position
