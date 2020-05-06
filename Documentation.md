@@ -2,17 +2,17 @@
 
 ### Transformation for hits + parameters:
 
-These transformations have two purposes:
+These transformations serve two purposes:
 
 1. perform non-linear transforms to facilitate the work of the NN (NNs have issues with circular/spherical quantities)
 42. provide quantities reflecting approximate symmetries
 42. apply time symmetry
 
-Inputs:
+**Inputs:**
 * hits: (x, y, z) DOM position, hit time, hit charge (unused)
 * params: (x, y, z, t) vertex, (zen, az) neutrino direction, E_trck, E_cscd
 
-Outputs:
+**Outputs:**
 * `delta`: difference to speed-of-light travel between hit and event vertex
 * `dist`: distance event vertex - hit DOM position (= length of `d`)
 * `costheta`: zenith angle between event vertex and hit DOM position
