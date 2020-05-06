@@ -1,4 +1,4 @@
-## Welcome to the freeDOM wiki!
+## Welcome to the *free*DOM wiki!
 
 Let's use this place to collect ideas, references, presentations etc
 
