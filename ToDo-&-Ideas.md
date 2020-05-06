@@ -25,3 +25,4 @@
 * Use available gradients?
 * for beginning, could use same minimizer as retro (spherical CRS), as it is a known part of the equation
 * What about actually sampling the posterior, now that we'd have a fast enough likelihhod?
+* Constraints from valid parameter ranges
