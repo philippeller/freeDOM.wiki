@@ -22,3 +22,7 @@ These transformations serve two purposes:
 * `v` : 3-component vector, absolute vertex position
 * `E_trck` : track energy
 * `E_cscd` : cascade energy
+
+### Transformation for total charge + parameters:
+
+This layer simply strips out the time from the params, and converts the neutrino direction to a 3-component conditionality vector `dir`.
