@@ -1,7 +1,10 @@
 ## Likelihood part
 
 * Large scale training
-* What MC to train on? L2, L7, …?
+** use `tf.data` API for efficient transfers
+** current shuffling is extremely inefficient, do that on GPU
+* What MC to train on?
+** L2, L7, …?
 * Semi-supervised training on data?
 * Try with Upgrade MC
 * Determine valid parameter ranges
