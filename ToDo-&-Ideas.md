@@ -16,7 +16,8 @@
     2: icecube.dataclasses.PulseFlags.ATWD
     4: icecube.dataclasses.PulseFlags.FADC
     ```
-  We may want two flags (that are 0 or 1), LC or not and ATWD vs. FADC
+  We may want two flags (that are 0 or 1), LC or not and ATWD vs. FADC.
+  Pulse width is highly correlated with flag, but not 100%.
 * Include charge as training weights for pulses
 
 ## Reco part
