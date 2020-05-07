@@ -10,6 +10,7 @@ Ideas and suggestions that were discussed:
 * First step: use SRTTW pulses and CRS minimizer and DeepCore events, compare to known recos. We may not expect too much of an improvement in resolutions, but in speed
 * Should be rel. straight forward to then use the same technique applied to ICU
 * Validity range of parameters should be assessed and corresponding constraints used in the minimization process. Could restrict ourselves to a smaller parameter space for the beginning to keep things simple
+* PSU has and will likely get even better Deep Learning optimized compute resources: accounts could be requested if needed by Doug
 
 Tasks:
 ------
