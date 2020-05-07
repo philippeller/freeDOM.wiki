@@ -17,6 +17,7 @@
     4: icecube.dataclasses.PulseFlags.FADC
     ```
   We may want two flags (that are 0 or 1), LC or not and ATWD vs. FADC
+* Include charge as training weights for pulses
 
 ## Reco part
 
