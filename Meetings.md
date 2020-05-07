@@ -17,3 +17,5 @@ We decided it would be a good idea to separate the likelihood part (NN) from the
 * PSU wants to take care of the latter, i.e. provide a general reco framework that takes any likelihood function as input
 * Jan will use his experience of validating tables-based lieklihoods to validate the NN likelihood. For example compare to repeated simulation of a given event
 * Philipp to keep working on the NN training, i.e. providing the likelihood function
+
+**Next meeting**: Week of May 18, need to find suitable time
