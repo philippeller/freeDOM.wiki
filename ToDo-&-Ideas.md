@@ -1,8 +1,8 @@
 ## Likelihood part
 
 * Large scale training
-  * use `tf.data` API for efficient transfers
-  * current shuffling is extremely inefficient, do that on GPU
+  * use `tf.data` API for efficient transfers (done)
+  * current shuffling is extremely inefficient (done)
 * What MC to train on?
   * L2, L7, …?
 * Semi-supervised training on data?
@@ -19,6 +19,7 @@
   We may want two flags (that are 0 or 1), LC or not and ATWD vs. FADC.
   Pulse width is highly correlated with flag, but not 100%.
 * Include charge as training weights for pulses
+* Check output node bias, has very wild behaviour. maybe fix to 0
 
 ## Reco part
 
