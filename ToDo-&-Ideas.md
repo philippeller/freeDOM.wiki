@@ -19,7 +19,7 @@
   We may want two flags (that are 0 or 1), LC or not and ATWD vs. FADC.
   Pulse width is highly correlated with flag, but not 100%.
 * Include charge as training weights for pulses
-* Check output node bias, has very wild behaviour. maybe fix to 0
+* Check output node bias, has very wild behaviour. maybe fix to 0...or maybe this is just the case as it is a single number
 
 ## Reco part
 
