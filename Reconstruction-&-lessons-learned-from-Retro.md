@@ -43,7 +43,7 @@
   * If we're using GPU's, can we get the GPU to store the (llh, parameters) points and perform posterior analysis there?
 * Max-LLH value found (this should apply for all optimizers)
 * Average LLH of final set of "live" points (or best-N points) for a reco (applies to e.g., MultiNest, CRS)
-* Expect this to be more robust than max-LLH, provide better / less noisy data/MC and reco1(random seed x) vs. reco2(random seed y) type comparisons
+  * Expect this to be more robust than max-LLH, provide better / less noisy data/MC and reco1(random seed x) vs. reco2(random seed y) type comparisons
 * Analyze distribution of (parameters, LLH)-space
   * Mean, median, lower bound, upper bound in each dimension (or treat connected spherical dimensions simultaneously) of all points within some Delta-LLH of max-LLH
   * Parabaloid fit?
