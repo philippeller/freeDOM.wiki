@@ -27,7 +27,8 @@
   * genetic algorithms
   * etc.
 * Make it possible to nest optimizers -- divide parameter space up into nested optimization problems. E.g., outer optimizer chooses parameters (p0, p1). Inner optimizer then chooses (p2, p3) with (p0, p1) fixed to values picked by outer optimizer.. Inner inner optimizer then chooses p4 with (p0, p1, p2, p3) set to values chose by other optimizers, etc.
-  * Generalizes the idea of Pegleg to reduce dimensionality "load" on any one optimizer.
+  * Generalizes the idea of Pegleg-ing track segments to reduce dimensionality "load" on any one optimizer.
+  * Note that justification for Pegleg-ing is not just dimensionality reduction, but also its speedup because it reuses what's already been computed from previous track segments; this won't be the case for freeDOM
 * All of this has to be quite fast in order to get the most out of our fast LLH evaluation!
   * Numba now has a context manager which allows for switching to run object-mode code within otherwise nopython code. I haven't used this before, but it might make it possible to write "fast" code that is also able to use arbitrary optimizers with pure-Python interfaces...
 * We may evaluate tons of LLH's, so keeping all of them might be a memory hog, plus having too many (useless) points makes post-processing take longer
