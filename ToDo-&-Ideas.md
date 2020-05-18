@@ -20,6 +20,8 @@
   Pulse width is highly correlated with flag, but not 100%.
 * Include charge as training weights for pulses
 * Check output node bias, has very wild behaviour. maybe fix to 0...or maybe this is just the case as it is a single number
+* Should we add causality constraints? Or is it a bad idea given noise?
+* Could also limit parameter ranges in transformation layer, and do sqrt(r) etc
 
 ## Reco part
 
