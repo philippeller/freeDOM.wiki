@@ -1,6 +1,6 @@
 ## 20. May 2020
 
-* Aaron implemented a GA+simulated annealing optimizer, which requests 250 llh evaluations in batch mode. using that he can reco an event in ~500-700 ms. Resolutions look already quite reasonable (expect for ~10% of events where the minimization failed, those could be outside of where our NN is valid, needs to be investigated).
+* Aaron implemented a GA+simulated annealing optimizer, which requests 250 llh evaluations in batch mode. using that he can reco an event in ~500-700 ms. Resolutions look already quite reasonable (except for ~10% of events where the minimization failed, those could be outside of where our NN is valid, needs to be investigated).
 * Time has some outliers, and especially cascade energy has a larger tail on the positive side (fitted energy too high).
 * it's plausible these limitations are from the likelihood itself. Charge net being the suspect
 * ways to improve `chargenet`:
