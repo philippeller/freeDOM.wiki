@@ -8,4 +8,4 @@ The likelihood-free inference part is based on these works:
 
 Here are some talks by Philipp:
 * [likelihood free inference](files/talks/likelihood_free.pdf)
-* [single hits & total charge NNs](files/talks/likelihood_free.pdf)
+* [single hits & total charge NNs](files/talks/single_hit_tot_charge_nn.pdf)
